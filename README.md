@@ -12,7 +12,7 @@
 | 91sanji | 91三级片 | 1.0.4 |
 | 91shex | 91SHEX | 1.0.5 |
 | aihuangdou | 黄桃短剧 | 1.0.10 |
-| avporn | AVPORN | 1.0.2 |
+| avporn | AVPORN | 1.0.3 |
 | cableav | CableAV | 1.0.0 |
 | huangguoai | 黄果 AI | 2.0.2 |
 | javmenu | JAVMenu | 1.0.0 |
