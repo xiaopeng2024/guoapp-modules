@@ -1,0 +1,1 @@
+{"adult": true, "allowEmptyCatalog": true, "api": 2, "baseUrl": "https://tinyavideo.com", "browserFingerprint": true, "capabilities": ["search"], "description": "tinyavideo.com 站源", "dynamicHosts": {"httpsOnly": false, "includeSubdomains": true, "max": 8, "mode": "script"}, "hosts": ["tinyavideo.com"], "id": "tinyavideo", "name": "TinyAV", "runtime": "js", "version": "1.0.5"}

@@ -1,0 +1,1 @@
+{"adult":true,"allowEmptyCatalog":true,"api":2,"baseUrl":"https://javmenu.com/zh","browserFingerprint":true,"capabilities":["search"],"description":"javmenu.com 中文站源","dynamicHosts":{"httpsOnly":false,"includeSubdomains":true,"max":8,"mode":"script"},"hosts":["javmenu.com"],"id":"javmenu","name":"JAVMenu","runtime":"js","version":"1.0.0"}
